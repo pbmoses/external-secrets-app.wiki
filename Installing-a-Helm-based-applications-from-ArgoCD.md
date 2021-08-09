@@ -33,7 +33,7 @@ Finally, if we successfully sync the application, we will see the installation v
 
 In it's simplest form, it's that easy! 
 
-Check ArgoCD out and start to explore version controlled application, utilizing private repo, multiple project and more here:
+Check ArgoCD out and start to explore version controlled ArgoCD applications, utilizing private repos, multiple projects and more here:
 https://argoproj.github.io/argo-cd/
 
 **TL;DR Super Shortcut**
