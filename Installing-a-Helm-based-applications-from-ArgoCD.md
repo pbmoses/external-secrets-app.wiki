@@ -20,7 +20,7 @@ When adding the repo, if you have appropriate permission, you chart and versions
 
 ![Argo App Source](https://github.com/pbmoses/external-secrets-app/blob/main/helm_source.png)
 
-Utilizing a Helm repo with a defaults value.yml file, this will auto populate in the Parameter for the Argo App. If you would like to add custom variables, you can do so easily by manually editing the values box.  
+Utilizing a Helm repo with a defaults values.yaml file, this will auto populate in the Parameter for the Argo App. If you would like to add custom variables, you can do so easily by manually editing the values box.  
 
 ![Default values](https://github.com/pbmoses/external-secrets-app/blob/main/default_values.png?raw=true)
 
